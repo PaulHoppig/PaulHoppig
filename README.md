@@ -8,10 +8,14 @@
 ### 💡 What I Do
 I focus on the intersection of **power grid physics** and **smart software**. My goal is to make future energy grids smarter and more automated by combining traditional grid calculations with modern Machine Learning (ML).
 
-### 🔬 Highlight Project: Differentiable Grid Simulation
-* **The Problem:** Modern energy grids are complex, and optimizing them usually requires slow trial-and-error calculations.
-* **The Solution:** I built a simulation environment that connects real-world weather and energy predictions directly with grid physics using custom Python tools (`JAX` & `pandaPower`).
-* **The Result:** The system can directly "feel" how small changes (like shifting weather) impact the entire grid status, making grid optimization faster and more precise.
+### 🔬 Highlight Project: Differentiable Power Grid Simulation
+
+**The Challenge:** Changes in weather, energy production, or electricity demand can affect voltages, power flows, and losses throughout a grid. Understanding these effects usually requires many separate simulation runs.
+
+**My Approach:** I developed a modular Python framework that links models such as weather-based solar power calculations directly to an AC power flow simulation. The grid model is implemented with JAX and validated against pandapower.
+
+**The Result:** The framework can calculate how small changes in inputs, such as solar radiation or temperature, affect the grid. This makes it a flexible foundation for sensitivity analysis, optimization, and future research applications.
+
 
 ---
 
